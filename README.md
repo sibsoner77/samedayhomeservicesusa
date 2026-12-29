@@ -46,7 +46,7 @@ Every page carries canonical + Open Graph URLs on `https://samedayhomeservicesus
 
 ## What differs from the ChatGPT draft, and why
 
-1. **All public lead pricing removed.** The draft stated "$5 per accepted lead" on the homepage provider teaser, the providers page (twice), and inside the application consent text. Joe's standing rule: contractor/lead pricing is **never public**. This site says instead, everywhere it matters: *"Pricing and terms are shared privately with approved providers only."* There are no dollar figures for leads anywhere on the site.
+1. **All public lead pricing removed.** The draft stated a per-accepted-lead price on the homepage provider teaser, the providers page (twice), and inside the application consent text. Joe's standing rule: contractor/lead pricing is **never public**. This site says instead, everywhere it matters: *"Pricing and terms are shared privately with approved providers only."* There are no dollar figures for leads anywhere on the site.
 2. **The city directory is honest.** The draft's /cities page claimed "209 city guides" while most state sections were empty. This site claims only what exists: NYC as the launch market ("now serving"), named cities as "building coverage," and a real guide page only where one has actually been built (12 so far, listed above). Everywhere else routes to "request by ZIP — we're expanding."
 3. Smaller honesty fixes: the draft's fake "Application received" confirmation state is gone (the form is a transparent text/email handoff), and the draft's "Already approved? Sign in" link is gone (there is no provider portal to sign into).
 
