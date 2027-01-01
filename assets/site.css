@@ -115,3 +115,32 @@ footer.site .fineprint{font-size:.86rem;color:#9db4c6;margin-top:24px}
 @media (min-width:760px){.stickybar{display:none}footer.site{padding-bottom:34px}}
 img,svg{max-width:100%;height:auto}
 .icon{width:42px;height:42px;color:var(--accent)}
+
+/* --- 2026-12-31 rebuild additions --- */
+.hero-photo{width:100%;border-radius:16px;margin-top:26px;box-shadow:0 10px 30px rgba(0,0,0,.3);display:block}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hero .cta-row .btn{margin:0}
+.btn.light{background:#fff;color:var(--navy)!important}
+.btn.light:hover{background:#e8eff5}
+.cards .card img.cardimg{width:100%;height:170px;object-fit:cover;border-radius:10px;margin-bottom:12px;display:block}
+figure.shot{margin:18px 0}
+figure.shot img{width:100%;border-radius:14px;display:block}
+figure.shot figcaption{font-size:.88rem;color:var(--muted);margin-top:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px;display:block}
+.package-band{background:var(--soft-green);border:2px solid var(--accent);border-radius:16px;padding:28px;margin:30px 0}
+.package-band h2{margin-top:0}
+.stickybar a.text{background:var(--navy);color:#fff}
+.stickybar a.quote{background:#fff;color:var(--navy)}
+/* Multi-step form */
+.ms-progress{display:flex;gap:6px;margin:0 0 18px}
+.ms-progress span{flex:1;height:8px;border-radius:99px;background:var(--line)}
+.ms-progress span.on{background:var(--accent)}
+.ms-step h3{margin-top:0}
+.ms-nav{display:flex;gap:10px;margin-top:18px}
+.ms-nav .btn{margin-top:0}
+.ms-nav .spacer{flex:1}
+form.lead .svcgrid{display:grid;gap:9px;margin:6px 0 4px}
+form.lead .svcgrid label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;font-weight:600;margin:0;cursor:pointer}
+form.lead .svcgrid label input{width:auto;margin-top:4px}
+form.lead input[type="file"]{padding:10px;background:#fff}
